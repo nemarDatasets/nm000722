@@ -1,0 +1,9 @@
+{
+  "TaskName": "walking",
+  "SamplingFrequency": 11.0,
+  "NIRSChannelCount": 98,
+  "NIRSSourceOptodeCount": 23,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 176.636,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,53 @@
+# DT_Data (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor interference in different dual
+
+## Source
+
+- Repository: figshare (figshare:24566443)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.24566443.v1
+- URL: https://figshare.com/articles/dataset/DT_Data/24566443
+- Creators (repository metadata): OU, Zitong
+- Publication year: 2023
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1111/ejn.16333 [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 240 of 240 selected (nirs files in the release); subjects: 40; total duration: 11.923 h.
+- fNIRS recording files found by the census, by format: {'nirs': 240}. Only the nirs files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 7, 'xlsx': 1}. They stay available from the source repository.
+- Not converted (available from the source): the behavioural workbook (per-subject counting and 2-back answers and accuracy, walking distance and gait speed in single and dual tasks, dual-task interference scores); Homer aux channels and processed procResult in the .nirs files.
+- Tasks (BIDS task labels): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3.
+- Wavelengths (census, nm): 730; 850.
+- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 23520}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 40 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 240 of 240 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 640 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), named condition_1 (Homer stimulus column; no condition names in the files). Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.
+- Condition labels found by the census: 1.
+
