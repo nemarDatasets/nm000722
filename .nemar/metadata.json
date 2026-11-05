@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "OU, Zitong": {
+      "orcid": "0009-0005-4148-9847"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24566443.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.16333",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000722",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000722",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "DT_Data (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "417 MB (241 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants performing single and dual tasks to study cognitive-motor interference. Tasks include resting, walking, 2-back, serial subtraction by 3 (counting3), walking combined with 2-back, and walking combined with counting. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave intensity recordings at 730 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (730 and 850 nm) with Homer .nirs files converted to SNIRF 1.1. Block onset markers are stored as events. A 2-D probe layout is provided, and no filtering, resampling or cropping was applied during conversion.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "cognitive-motor interference"
+    },
+    {
+      "term": "dual task"
+    },
+    {
+      "term": "walking"
+    },
+    {
+      "term": "working memory"
+    }
+  ],
+  "source_hash": "e919a703978606e4875408fd2f041b1206f0a5bed2184c08a47dda5f448b6ea1"
+}
