@@ -1,5 +1,5 @@
 {
-  "Name": "DT_Data (fNIRS)",
+  "Name": "fNIRS dual-task recordings (Ou 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
