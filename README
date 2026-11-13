@@ -62,7 +62,7 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 
 - Repository record: OU, Zitong (first author) (2023). DT_Data. https://doi.org/10.6084/m9.figshare.24566443.v1
 - Association with this dataset: no-paper (data statement: figshare record 10.6084/m9.figshare.24566443.v1 'DT_Data' (no description); the EJN 2024 paper 10.1111/ejn.16333 (Ou et al.) has no fetched text [...]; N: not stated in the record / deposit 40 sub-* folders, 240 snirf; task: not stated in the record / deposit TaskName resting, walking, 2back, counting3, walkingand2back, walkingandcounting3 (40 each); device: not stated in the record / deposit 11 Hz; 23 sources, 15 detectors, 49 pairs; 730/850; authors: OU, Zitong (figshare creator) / deposit Authors: OU, Zitong).
-- Checked against this deposit at commit 590c22288d2d (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 590c22288d2d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.24566443.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
