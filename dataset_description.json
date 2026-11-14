@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS dual-task recordings (Ou 2023)",
+  "Name": "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,7 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "911207ec88",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000722/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

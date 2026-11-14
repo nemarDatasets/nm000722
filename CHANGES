@@ -1,3 +1,8 @@
+1.0.5
+  - Name changed to "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)" (was "fNIRS dual-task recordings (Ou 2023)"); README title updated to match
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
