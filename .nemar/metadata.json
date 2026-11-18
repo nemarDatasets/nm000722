@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants performing single and dual tasks to study cognitive-motor interference. Tasks include resting, walking, 2-back, serial subtraction by 3 (counting), and walking combined with 2-back or counting. Recordings were made at two wavelengths (730 and 850 nm) and converted from Homer .nirs files to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 23 sources and 15 detectors (49 channel pairs) at about 11 Hz. Each participant completed resting, walking, 2-back, counting, walking+2-back and walking+counting tasks, with block onset markers. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants performing single and dual tasks to study cognitive-motor interference. Tasks were resting, walking, a 2-back task, serial subtraction by 3 (counting), and walking combined with 2-back or counting. Data were recorded at two wavelengths (730 and 850 nm) and converted from Homer .nirs files to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 23 sources and 15 detectors (49 channel pairs) at 730 and 850 nm. Each participant completed resting, walking, 2-back, counting, walking+2-back and walking+counting runs with block onset markers. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,16 +19,20 @@
       "term": "cognitive-motor interference"
     },
     {
-      "term": "dual task"
+      "term": "dual-task"
     },
     {
-      "term": "walking"
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
       "term": "2-back working memory task"
     },
     {
-      "term": "serial subtraction"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -73,5 +77,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "5e98874d91be30dd93d8268c3e3f99382a344b3d9c468035d91ebecb05348dd3"
+  "source_hash": "416bc3dbf8207c729d519468b74b23537c3b2aa1b6dd421c104437ec2b68a4bf"
 }
