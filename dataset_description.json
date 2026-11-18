@@ -28,5 +28,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.16333).",
   "EthicsApprovals": [
     "Ethical clearance obtained from the Guangdong Provincial People's Hospital"
-  ]
+  ],
+  "Version": "1.0.8"
 }

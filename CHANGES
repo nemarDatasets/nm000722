@@ -1,3 +1,6 @@
+1.0.8
+  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+
 1.0.7
   - dataset_description.json: EthicsApprovals added from the dataset's own paper (doi:10.1111/ejn.16333), quoted verbatim.
   - README: the association line now names the dataset's own paper (doi:10.1111/ejn.16333), with the basis (cited in ReferencesAndLinks and HowToAcknowledge; participant count matches); the earlier record-only result is kept in the same line.
