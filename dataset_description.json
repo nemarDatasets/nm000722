@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)",
+  "Name": "DT_Data (fNIRS): Raw data for cognitive-motor dual-task conditions",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
