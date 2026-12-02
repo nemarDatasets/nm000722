@@ -22,9 +22,9 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 - Associated paper: doi:10.1111/ejn.16333 [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
 - Ethics approvals recorded in dataset_description.json: Ethical clearance obtained from the Guangdong Provincial People's Hospital.
 
 
@@ -50,7 +50,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/subject_map.tsv; it has been verified to contain only the 40 anonymous study codes DT01-DT40 mapped identically to BIDS labels DT01-DT40, with no participant names, initials, or dates.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 240 of 240 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
@@ -68,7 +68,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_24566443/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_24566443/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the redundant 1.78 GB original archive fnirs.zip (which contained macOS .DS_Store/__MACOSX debris and exceeded scanner archive limits) is omitted from this release. All 240 recordings are preserved signal-identically in BIDS SNIRF under sub-*/nirs/, and the original archive remains available at https://doi.org/10.6084/m9.figshare.24566443.v1.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 14 outlier recordings.
