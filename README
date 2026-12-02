@@ -1,10 +1,15 @@
-# fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)
+# DT_Data
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor interference in different dual
+
+
+## Citation and contact
+
+OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -15,6 +20,17 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1111/ejn.16333 [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethical clearance obtained from the Guangdong Provincial People's Hospital.
+
+
+## At a glance
+
+- 40 participant(s); 240 SNIRF recording(s); task(s): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

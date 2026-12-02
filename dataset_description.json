@@ -1,5 +1,5 @@
 {
-  "Name": "DT_Data (fNIRS): Raw data for cognitive-motor dual-task conditions",
+  "Name": "DT_Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -16,12 +16,12 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "911207ec88",
       "CodeURL": "https://github.com/nemarDatasets/nm000722/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.24566443.v1",
+      "DOI": "10.6084/m9.figshare.24566443.v1",
       "URL": "https://figshare.com/articles/dataset/DT_Data/24566443"
     }
   ],
@@ -29,5 +29,5 @@
   "EthicsApprovals": [
     "Ethical clearance obtained from the Guangdong Provincial People's Hospital"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }
