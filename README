@@ -9,7 +9,7 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 
 ## Citation and contact
 
-OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. This deposit is a signal-identical BIDS conversion of that release.
+OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 
 ## At a glance
 
-- 40 participant(s); 240 SNIRF recording(s); task(s): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
+- 40 participant(s); 240 SNIRF recording(s); task(s): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3; sampling 11.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
@@ -68,7 +68,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_24566443/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the redundant 1.78 GB original archive fnirs.zip (which contained macOS .DS_Store/__MACOSX debris and exceeded scanner archive limits) is omitted from this release. All 240 recordings are preserved signal-identically in BIDS SNIRF under sub-*/nirs/, and the original archive remains available at https://doi.org/10.6084/m9.figshare.24566443.v1.
+- sourcedata/figshare_24566443/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the redundant 1.78 GB original archive fnirs.zip (which contained macOS .DS_Store/__MACOSX debris and exceeded scanner archive limits) is omitted from this release. All 240 recordings are preserved converted from upstream recordingsly in BIDS SNIRF under sub-*/nirs/, and the original archive remains available at https://doi.org/10.6084/m9.figshare.24566443.v1.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 14 outlier recordings.

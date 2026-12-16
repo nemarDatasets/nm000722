@@ -22,7 +22,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.24566443.v1",
-      "URL": "https://figshare.com/articles/dataset/DT_Data/24566443"
+      "URL": "https://figshare.com/articles/dataset/DT_Data/24566443",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.16333).",
