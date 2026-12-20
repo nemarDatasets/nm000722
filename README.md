@@ -1,4 +1,4 @@
-# DT_Data
+# DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -9,7 +9,7 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 
 ## Citation and contact
 
-OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. This deposit is a converted from upstream recordings BIDS conversion of that release.
+OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. This deposit is a BIDS-NIRS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 
 ## At a glance
 
-- 40 participant(s); 240 SNIRF recording(s); task(s): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3; sampling 11.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 40 participant(s); 240 SNIRF recording(s); task(s): 2back, counting3, resting, walking, walkingand2back, walkingandcounting3; sampling 11.0 Hz (98 optical channels per recording at 11.0 Hz; see Conversion below).
 
 ## Contents of this copy
 
@@ -82,3 +82,10 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-DT01/`..`sub-DT40/nirs/`: 40 subject directories containing 240 continuous-wave SNIRF recordings (98 channels per recording at 11.0 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sourcedata/`: upstream Figshare provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), `sourcedata/subject_map.tsv` (containing only anonymous identity codes `DT01`–`DT40` mapped identically to BIDS labels, with no names, initials, or dates), `sourcedata/paper/`, and `sourcedata/figshare_24566443/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `DT文章数据表.xlsx`).
+- `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
+- `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
