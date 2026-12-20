@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "DT_Data",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from 40 participants performing single and dual tasks, including resting, walking, a 2-back task, serial subtraction by 3 (counting3), and walking combined with each cognitive task. It supports investigation of cognitive-motor interference. Data are 240 continuous-wave recordings at 730 and 850 nm, converted from the original Homer .nirs files to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 23 sources and 15 detectors (49 channel pairs) at about 11 Hz. Each participant completed resting, walking, 2-back, counting3, walking+2-back and walking+counting3 tasks. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 40 participants performing cognitive-motor dual-task paradigms. Tasks include resting, walking, 2-back, serial subtraction by 3, and walking combined with 2-back or serial subtraction. Recordings were acquired at 11 Hz with 730 and 850 nm wavelengths, and were converted to BIDS-NIRS (SNIRF) from the original figshare release. The data support study of cognitive-motor interference in single and dual tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 23 sources and 15 detectors (98 channels) at 730 and 850 nm. Each of 40 participants completed resting, walking, 2-back, counting-by-3, walking+2-back and walking+counting-by-3 tasks. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,27 +16,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "dual task"
     },
     {
       "term": "cognitive-motor interference"
     },
     {
-      "term": "dual task"
+      "term": "walking"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "working memory"
     },
     {
-      "term": "Memory, Short-Term",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -81,5 +75,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "906dbf7c5430377ec5cb9949197b4663f9cf8de7e887c291884577df26e979d8"
+  "source_hash": "bbfe80079dc7cf29fba25b4f2e7c37f255ada3af8c2ede9f3a9008bdfcd54621"
 }
