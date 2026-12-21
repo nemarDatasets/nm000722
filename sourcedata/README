@@ -19,4 +19,4 @@ Every original file was screened (archives and office files member by member, HD
 
 ## Updates in this release
 
-- Removed and not included: redundant original archive sourcedata/figshare_24566443/fnirs.zip (contained macOS .DS_Store/__MACOSX debris and hit archive scan limits; original remains at https://doi.org/10.6084/m9.figshare.24566443.v1). Verified sourcedata/subject_map.tsv contains only anonymous study codes DT01-DT40 mapped identically to BIDS labels.
+- Removed and not included: redundant original archive sourcedata/figshare_24566443/fnirs.zip (contained macOS .DS_Store/__MACOSX debris and hit archive scan limits; original remains at https://doi.org/10.6084/m9.figshare.24566443.v1). Verified sourcedata/participant_codes.tsv contains only anonymous study codes DT01-DT40 mapped identically to BIDS labels.
