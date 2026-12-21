@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants performing cognitive-motor dual-task paradigms. Tasks include resting, walking, 2-back, serial subtraction by 3 (counting3), and the combined walking+2-back and walking+counting conditions, acquired with 98 channels at 11 Hz using 730 and 850 nm wavelengths. It supports investigation of cognitive-motor interference in different dual tasks and is provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz (23 sources, 15 detectors, 730/850 nm) while participants completed resting, walking, 2-back, counting3, walking+2-back and walking+counting3 tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of cognitive-motor interference in 40 participants performing single and dual tasks. Tasks are resting, walking, 2-back, serial subtraction by 3, walking while performing the 2-back task, and walking while performing serial subtraction. Continuous-wave recordings (730 and 850 nm, 11 Hz, 98 channels) are provided in BIDS-NIRS format as SNIRF files, converted from the original Homer .nirs files.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 23 sources and 15 detectors (49 source-detector pairs, 98 channels) at 11 Hz. Each participant completed resting, walking, 2-back, counting-by-3, walking+2-back and walking+counting-by-3 conditions. Block onset markers were retained from the original Homer files, and no filtering or resampling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,7 @@
       "term": "working memory"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -75,5 +73,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "c383e5c78ea0e56a66353b5296cb11829137037de0d2c782c8f584fbd85f4d86"
+  "source_hash": "8fa41f5168e346aeb2b0127da2f5a2366321a87d82496f02a890d0aab285fbf8"
 }
