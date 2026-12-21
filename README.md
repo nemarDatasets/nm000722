@@ -50,7 +50,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/subject_map.tsv; it has been verified to contain only the 40 anonymous study codes DT01-DT40 mapped identically to BIDS labels DT01-DT40, with no participant names, initials, or dates.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/participant_codes.tsv; it has been verified to contain only the 40 anonymous study codes DT01-DT40 mapped identically to BIDS labels DT01-DT40, with no participant names, initials, or dates.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 240 of 240 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
@@ -86,6 +86,6 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-DT01/`..`sub-DT40/nirs/`: 40 subject directories containing 240 continuous-wave SNIRF recordings (98 channels per recording at 11.0 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: upstream Figshare provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), `sourcedata/subject_map.tsv` (containing only anonymous identity codes `DT01`–`DT40` mapped identically to BIDS labels, with no names, initials, or dates), `sourcedata/paper/`, and `sourcedata/figshare_24566443/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `DT文章数据表.xlsx`).
+- `sourcedata/`: upstream Figshare provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), `sourcedata/participant_codes.tsv` (containing only anonymous identity codes `DT01`–`DT40` mapped identically to BIDS labels, with no names, initials, or dates), `sourcedata/paper/`, and `sourcedata/figshare_24566443/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `DT文章数据表.xlsx`).
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

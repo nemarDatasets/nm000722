@@ -22,7 +22,7 @@
   "year": 2023,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
   "plain_text": "text/nm000722.txt",
-  "meta": "text/nm000722.meta.json"
+  "meta": "upstream_metadata.json"
  },
  "association": {
   "verdict": "no-paper",
