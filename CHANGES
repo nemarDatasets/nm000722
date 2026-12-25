@@ -1,3 +1,6 @@
+1.0.17	2026-12-25
+	- Stored repeated fields in the original conversion validator log once per distinct value. All 5,402 entries reconstruct in order, and the smaller file allows identifier screening.
+
 1.0.16	2026-12-25
 	- Verified that the earlier participant code list repeated the same anonymous codes. Clarified current files and historical content in README.md.
 	- Quoted the paper's ethics and consent statement and added the instrument manufacturer and model to all 240 recording sidecars.
