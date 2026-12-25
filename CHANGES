@@ -1,4 +1,5 @@
 1.0.14	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Generated full 4-file derivatives/neuralreport/ QC summary (40 subjects, 240 SNIRF recordings, 11.92 hours).
 	- Renamed anonymous DT01-DT40 identity map to sourcedata/participant_codes.tsv and removed phantom path references in CHANGES.
 
