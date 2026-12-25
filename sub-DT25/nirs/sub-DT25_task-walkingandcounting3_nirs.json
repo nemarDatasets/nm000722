@@ -5,5 +5,7 @@
   "NIRSSourceOptodeCount": 23,
   "NIRSDetectorOptodeCount": 15,
   "RecordingDuration": 175.727,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Wuhan Znion Technology Co.",
+  "ManufacturersModelName": "BS-3000"
 }

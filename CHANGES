@@ -1,3 +1,8 @@
+1.0.16	2026-12-25
+	- Verified that the earlier participant code list repeated the same anonymous codes. Clarified current files and historical content in README.md.
+	- Quoted the paper's ethics and consent statement and added the instrument manufacturer and model to all 240 recording sidecars.
+	- Documented the wavelength discrepancy between the paper and the files, pinned the source URL and removed computing environment references from the quality report. No recording changed.
+
 1.0.15	2026-12-25
 	- README no longer describes sourcedata/ files, including the former participant code list, that are not in this copy.
 	- Restored the value column of all 240 events files to the source stimulus amplitude (1.0 for every marker). Version 1.0.14 had replaced it with codes 1 and 2 that are not in the source. Onsets, durations and trial_type were not changed.
