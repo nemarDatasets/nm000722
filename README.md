@@ -1,12 +1,12 @@
 # DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy (the `sourcedata/` folder was removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.24566443.v1.
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor interference in different dual
+raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor interference in different dual tasks"
 
 
 ## Citation and contact
@@ -52,7 +52,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/participant_codes.tsv; it has been verified to contain only the 40 anonymous study codes DT01-DT40 mapped identically to BIDS labels DT01-DT40, with no participant names, initials, or dates.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. All 40 subjects keep the study codes of the source release (DT01-DT40), so no source-to-BIDS mapping file is needed and none is included. Versions up to 1.0.14 carried such a file; it listed only these 40 codes, each mapped to itself, and held no names, initials or dates.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 240 of 240 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
@@ -65,13 +65,12 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Events
 
 - 640 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), named condition_1 (Homer stimulus column; no condition names in the files). Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.
+- Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), labelled `condition_1` (161 markers) or `1` (479 markers) in `trial_type`; the source gives no meaning for these labels. `value` holds the stimulus amplitude stored in the source file; it is 1.0 for every marker and is not a condition code. Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.
 - Condition labels found by the census: 1.
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- sourcedata/figshare_24566443/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the redundant 1.78 GB original archive fnirs.zip (which contained macOS .DS_Store/__MACOSX debris and exceeded scanner archive limits) is omitted from this release. All 240 recordings are preserved converted from upstream recordingsly in BIDS SNIRF under sub-*/nirs/, and the original archive remains available at https://doi.org/10.6084/m9.figshare.24566443.v1.
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, and the review and gate reports. To re-run code/conversion/run.sh, first download the source release into sourcedata/figshare_24566443/.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 14 outlier recordings.
 
@@ -80,7 +79,6 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 - Repository record: OU, Zitong (first author) (2023). DT_Data. https://doi.org/10.6084/m9.figshare.24566443.v1
 - Association with this dataset: own paper doi:10.1111/ejn.16333 (the deposit cites it in ReferencesAndLinks and HowToAcknowledge, and its participant count (40) equals the 40 participants of this deposit; checked against the paper's full text on 18 Nov 2026). Earlier check of the repository record alone: no-paper (data statement: figshare record 10.6084/m9.figshare.24566443.v1 'DT_Data' (no description); the EJN 2024 paper 10.1111/ejn.16333 (Ou et al.) has no fetched text ...; N: not stated in the record / deposit 40 sub-* folders, 240 snirf; task: not stated in the record / deposit TaskName resting, walking, 2back, counting3, walkingand2back, walkingandcounting3 (40 each); device: not stated in the record / deposit 11 Hz; 23 sources, 15 detectors, 49 pairs; 730/850; authors: OU, Zitong (figshare creator) / deposit Authors: OU, Zitong).
 - Checked against this deposit at commit 590c22288d2d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.24566443.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
@@ -88,6 +86,5 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-DT01/`..`sub-DT40/nirs/`: 40 subject directories containing 240 continuous-wave SNIRF recordings (98 channels per recording at 11.0 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: upstream Figshare provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), `sourcedata/participant_codes.tsv` (containing only anonymous identity codes `DT01`–`DT40` mapped identically to BIDS labels, with no names, initials, or dates), `sourcedata/paper/`, and `sourcedata/figshare_24566443/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `DT文章数据表.xlsx`).
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
