@@ -1,6 +1,6 @@
 # DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)
 
-The original source files are not part of this NEMAR copy (the `sourcedata/` folder was removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.24566443.v1.
+The original source files are not part of this NEMAR copy (they were removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.24566443.v1.
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -70,7 +70,7 @@ OU, Zitong. "DT_Data". https://figshare.com/articles/dataset/DT_Data/24566443. T
 
 ## Code and quality checks
 
-- code/: the conversion code and inputs used for this copy, and the review and gate reports. To re-run code/conversion/run.sh, first download the source release into sourcedata/figshare_24566443/.
+- code/: the conversion code and inputs used for this copy, and the review and gate reports. Re-running code/conversion/run.sh needs the source release, which has to be downloaded first; the script shows where it is expected.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 14 outlier recordings.
 

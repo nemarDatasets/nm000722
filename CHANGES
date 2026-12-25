@@ -2,6 +2,7 @@
 	- README no longer describes sourcedata/ files, including the former participant code list, that are not in this copy.
 	- Restored the value column of all 240 events files to the source stimulus amplitude (1.0 for every marker). Version 1.0.14 had replaced it with codes 1 and 2 that are not in the source. Onsets, durations and trial_type were not changed.
 	- Completed the truncated source description in the README.
+	- Replaced a personal contact address in the conversion scripts with a placeholder.
 
 1.0.14	2026-12-20
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
