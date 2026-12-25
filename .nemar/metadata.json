@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "An fNIRS dataset of cognitive-motor interference in dual-task paradigms, recorded from 40 participants. Tasks were resting, walking, 2-back, serial subtraction by 3 (counting3), and the combined walking+2-back and walking+counting conditions. Continuous-wave recordings (730/850 nm, 11 Hz, 98 channels) were converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS (23 sources, 15 detectors, wavelengths 730 and 850 nm, 11 Hz sampling) was recorded in Homer .nirs format and converted to SNIRF 1.1. Each participant performed single tasks (resting, walking, 2-back, counting by 3) and dual tasks (walking with 2-back, walking with counting). Block onset markers are stored as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants performing single and dual tasks that combine walking with cognitive loads. The tasks are resting, walking, 2-back, serial subtraction by 3 (counting3), walking with 2-back, and walking with counting3. The data were collected to study cognitive-motor interference and are provided in BIDS-NIRS format (SNIRF) with 98 channels at 11 Hz and wavelengths of 730 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 23 sources and 15 detectors (49 source-detector pairs, 98 channels) at 730 and 850 nm. Each participant completed resting, walking, 2-back, counting3, walking+2-back and walking+counting3 tasks. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,12 +28,8 @@
       "term": "working memory"
     },
     {
-      "term": "2-back"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -78,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8516826f3f21c527910aaf8f3d4ddc1a804786812829f90463ba7787be73361d"
+  "source_hash": "cd66f7f06c49730fa8e5003903b4817f962ab930d6c7cf833d28fa0fe9382a18"
 }
