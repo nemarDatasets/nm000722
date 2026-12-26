@@ -1,3 +1,6 @@
+1.0.22	2026-12-26
+	- Clarified that the preliminary paper comparison directory was historical. The current comparison is in code/study.md.
+
 1.0.21	2026-12-26
 	- Replaced the archived conversion inventory with source checks that read the original ZIP when the converter runs. Replaced the preliminary paper lookup with a study summary and verified acquisition details.
 
@@ -84,7 +87,7 @@
 	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2
-	- Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 590c22288d2d; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+	- Paper/report match (Bruno 2026-11-08): the former paper comparison directory (match.json: the facts-lane match made against commit 590c22288d2d; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
 	- The source paper folder was added: 10.6084_m9.figshare.24566443.v1.txt, LICENSE.txt (CC-BY).
 
 1.0.1
