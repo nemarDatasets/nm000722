@@ -1,18 +1,22 @@
 # DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)
 
-This BIDS-NIRS conversion contains 240 raw continuous-wave fNIRS recordings from 40 young adults. Each participant completed six conditions. The recordings total 11.923 hours.
+This BIDS-NIRS conversion contains 240 raw continuous-wave fNIRS recordings from 40 young adults. Each participant contributed a resting recording and five task recordings. The recordings total 11.923 hours.
 
 ## Source
 
 Zitong OU (2023). *DT_Data*, Figshare, version 1. https://doi.org/10.6084/m9.figshare.24566443.v1
 
-The source and this conversion use CC-BY-4.0. See LICENSE for the terms. Please cite the dataset and the associated paper, https://doi.org/10.1111/ejn.16333.
+The [DataCite record for this release](https://api.datacite.org/dois/10.6084/m9.figshare.24566443.v1) lists CC-BY-4.0, which also applies to this conversion. See LICENSE for the terms. Please cite the dataset and the associated paper, https://doi.org/10.1111/ejn.16333.
 
 All 240 Homer recordings in the source archive were converted to SNIRF. The current tree omits the original ZIP, the behavioural workbook and operating system files. Auxiliary channels and processed haemoglobin estimates from the Homer files were excluded. The raw intensity samples were neither filtered nor resampled.
 
 ## Participants and privacy
 
-The participant table contains only participant_id. Each study code identifies one participant across all six tasks. The earlier two-column code list held the same 40 anonymous study codes in both columns, unchanged and without the BIDS prefix. It linked to no other identifier and contained no names, initials or dates. That list remains in Git history and is absent from the current tree. The SNIRF headers use the study codes and mark the measurement date and time as unknown.
+The only column in `participants.tsv` is `participant_id`. Each identifier consists of the BIDS prefix `sub-` and the study code shared across that participant’s six recordings. The converter has a general rule for replacing names, initials or dates in source labels. None of the 40 study codes required replacement. The SNIRF headers mark the measurement date and time as unknown.
+
+Earlier revisions included a two-column table, first among the conversion notes and later under `sourcedata/`. Both columns repeated the same 40 study codes without the BIDS prefix. The table contained no filenames, names, initials, dates or additional identifiers. It remains in Git history. The current tree contains neither that table nor a file linking source filenames to BIDS paths.
+
+Earlier commits also retain three quality plots, the source workbook and the original archive. These files are absent from the current tree. The quality statistics remain in `code/qc/`.
 
 ## Ethics
 
@@ -41,4 +45,4 @@ The 240 event tables contain 640 onsets. The source labels in trial_type are `1`
 
 Each participant's nirs directory contains six SNIRF files with recording sidecars, channel tables and event tables. One optode table and one coordinate system sidecar serve all six tasks per participant. The six task-level event dictionaries are at the dataset root.
 
-Conversion scripts are in `code/conversion/`, optional processing scripts in `code/processing/` and quality checks in `code/qc/`. Repeating the conversion requires the original Figshare files. The automated quality report is in `derivatives/neuralreport/report.html`.
+Conversion scripts are in `code/conversion/`, optional processing scripts in `code/processing/` and quality checks in `code/qc/`. To repeat the conversion, use a separate working copy and supply the original Figshare files in the input directory specified by `code/conversion/run.sh`. The automated quality report is in `derivatives/neuralreport/report.html`.

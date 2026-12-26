@@ -152,7 +152,7 @@
  },
  "layout_flags": [],
  "layout_verdict": "CONSISTENT",
- "plots": [
+ "historical_plots_omitted": [
   "channels_distribution.png",
   "channels_quality.png",
   "channels_sd_heatmap.png"

@@ -1,3 +1,8 @@
+1.0.19	2026-12-26
+	- Clarified why the converter’s general rule for replacing identifying labels did not apply to this dataset. The earlier code list repeated the same study codes and is absent from this release.
+	- Reconciled the list’s history with the README and clarified the source licence, conversion inputs and omitted quality plots.
+	- Updated the paper comparison and removed references to unrelated private deposits from pipeline comments. No recording or event changed.
+
 1.0.18	2026-12-26
 	- Corrected the README description of the earlier participant code list: its two columns held identical study codes, without the BIDS prefix.
 	- Corrected the subject-label notes in code/review/packets__figshare_24566443.md: all 40 study codes were kept and none was replaced. No recording changed.
@@ -19,20 +24,20 @@
 1.0.14	2026-12-20
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Generated full 4-file derivatives/neuralreport/ QC summary (40 subjects, 240 SNIRF recordings, 11.92 hours).
-	- Renamed anonymous DT01-DT40 identity map to the participant code list and removed phantom path references in CHANGES.
+	- Renamed anonymous study code table to the participant code list and removed phantom path references in CHANGES.
 
 1.0.13	2026-12-20
 	- Expanded short upstream title "DT_Data" (<25 chars) to "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)" in dataset_description.json and README.md H1.
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, documented 98 channels per recording at 11.0 Hz, reconciled the participant code list (anonymous DT01-DT40 identity map only) and the source inventory folder contents in Directory layout.
+	- Renamed README to README.md, documented 98 channels per recording at 11.0 Hz, reconciled the participant code list (anonymous study codes only) and the source inventory folder contents in Directory layout.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
 
 1.0.12	2026-12-11
 	- Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
 1.0.11	2026-12-02
-	- Reconciled README and CHANGES regarding the participant code list: confirmed and documented that it contains only anonymous study codes DT01-DT40 mapped identically to BIDS labels (no names, initials, or dates).
-	- Omitted redundant source archive former fnirs.zip archive (removed in v1.0.11) (contained macOS .DS_Store/__MACOSX debris and hit scanner archive limits); all 240 neural recordings remain converted from upstream recordings under sub-*/nirs/ and the original archive remains at Figshare DOI 10.6084/m9.figshare.24566443.v1.
+	- Reconciled README and CHANGES regarding the participant code list: confirmed and documented that it contains only anonymous study codes repeated unchanged in both columns (no names, initials, or dates).
+	- Omitted the redundant fnirs.zip archive (contained macOS .DS_Store/__MACOSX debris and hit scanner archive limits); all 240 neural recordings remain converted from upstream recordings under sub-*/nirs/ and the original archive remains at Figshare DOI 10.6084/m9.figshare.24566443.v1.
 	- Updated README licence wording (CC-BY-4.0), the source-folder README, code/README, and code/pipeline/fnirs_deposit.sh ($HOME path). No signal data changed.
 	- Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
@@ -61,7 +66,7 @@
 
 1.0.5
 	- Name changed to "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)" (was "fNIRS dual-task recordings (Ou 2023)"); README title updated to match
-	- former conversion subject map (moved in v1.0.11) moved to the participant code list (participant-code mapping only in sourcedata).
+	- Moved the two-column study code list from the conversion review directory to sourcedata/. Both columns contained identical codes. The list was subsequently renamed and removed.
 	- GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.4

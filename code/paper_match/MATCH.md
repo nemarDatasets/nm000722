@@ -1,11 +1,7 @@
-# Paper/report match of this deposit
+# Study and source verification
 
-- Repository record: OU, Zitong (first author) (2023). DT_Data. https://doi.org/10.6084/m9.figshare.24566443.v1
-- Association: no-paper (data statement: figshare record 10.6084/m9.figshare.24566443.v1 'DT_Data' (no description); the EJN 2024 paper 10.1111/ejn.16333 (Ou et al.) has no fetched text ...; N: not stated in the record / deposit 40 sub-* folders, 240 snirf; task: not stated in the record / deposit TaskName resting, walking, 2back, counting3, walkingand2back, walkingandcounting3 (40 each); device: not stated in the record / deposit 11 Hz; 23 sources, 15 detectors, 49 pairs; 730/850; authors: OU, Zitong (figshare creator) / deposit Authors: OU, Zitong).
-- Checked against commit 590c22288d2d of this dataset.
-- Licence of the copy used: CC-BY.
-- Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
-- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
+Figshare identifies *DT_Data* (https://doi.org/10.6084/m9.figshare.24566443.v1) as the raw data for “Functional near-infrared spectroscopy evidence of cognitive-motor interference in different dual tasks” (https://doi.org/10.1111/ejn.16333). The earlier automated comparison in `match.json` used the registry record alone and predates this full-text check.
 
-| fact | deposit value | paper value | verdict | quote | source/page |
-| --- | --- | --- | --- | --- | --- |
+The paper describes 40 participants, five experimental tasks and rest. Each of the 40 participant folders contains one recording for each of those six conditions. The paper reports a BS-3000 instrument, 49 measurement pairs and 11 Hz sampling. Each SNIRF recording contains two intensity channels per pair at 11 Hz. The paper gives 760 and 850 nm, while the SNIRF files and channel tables give 730 and 850 nm. The conversion keeps the recorded wavelengths.
+
+The Participants section states, “Ethical clearance was obtained from the Guangdong Provincial People's Hospital. All participants signed the informed consent.”
