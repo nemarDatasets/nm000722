@@ -12,7 +12,7 @@ All 240 Homer recordings in the source archive were converted to SNIRF. The curr
 
 ## Participants and privacy
 
-The participant table contains only participant_id. Each study code identifies one participant across all six tasks. The earlier two-column code list repeated each of the 40 study codes with the BIDS prefix added. It contained no names, initials or dates. That list remains in Git history and is absent from the current tree. The SNIRF headers use the study codes and mark the measurement date and time as unknown.
+The participant table contains only participant_id. Each study code identifies one participant across all six tasks. The earlier two-column code list held the same 40 anonymous study codes in both columns, unchanged and without the BIDS prefix. It linked to no other identifier and contained no names, initials or dates. That list remains in Git history and is absent from the current tree. The SNIRF headers use the study codes and mark the measurement date and time as unknown.
 
 ## Ethics
 

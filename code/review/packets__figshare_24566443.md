@@ -172,7 +172,7 @@ sub-DT40
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label formed by adding the sub- prefix to the anonymous study code."
   }
 }
 
@@ -215,7 +215,7 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: all 40 source codes are plain anonymous study codes and are kept unchanged as the BIDS labels. No label was replaced.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 240 of 240 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.

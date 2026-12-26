@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+	- Corrected the README description of the earlier participant code list: its two columns held identical study codes, without the BIDS prefix.
+	- Corrected the subject-label notes in code/review/packets__figshare_24566443.md: all 40 study codes were kept and none was replaced. No recording changed.
+
 1.0.17	2026-12-25
 	- Stored repeated fields in the original conversion validator log once per distinct value. All 5,402 entries reconstruct in order, and the smaller file allows identifier screening.
 
