@@ -1,3 +1,6 @@
+1.0.23	2026-12-26
+	- Marked eight channels as bad with a reason in four channel tables of sub-DT04 and sub-DT21: four without signal and four partly flat. README lists them. No recording changed.
+
 1.0.22	2026-12-26
 	- Clarified that the preliminary paper comparison directory was historical. The current comparison is in code/study.md.
 

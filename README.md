@@ -26,6 +26,8 @@ The Participants section of the paper states, “Ethical clearance was obtained 
 
 The paper identifies the instrument as a BS-3000 from Wuhan Znion Technology Co. Acquisition and deposited sampling rates are both 11 Hz. The 23 sources and 15 detectors form 49 measured pairs. Each pair has two wavelengths, yielding 98 intensity channels per recording. All 240 SNIRF probe tables and channel tables specify 730 and 850 nm. The paper reports 760 and 850 nm. The conversion retains the file values. The optode tables give two-dimensional layout coordinates with z unavailable.
 
+Eight channels, all at 850 nm, are marked `bad` in the channel tables. Four hold no signal: `S12_D9` in `sub-DT04` (resting), and `S12_D8`, `S12_D9` and `S18_D9` in `sub-DT21` (counting3). Four are partly flat: `S11_D6` in `sub-DT04` (resting), and `S15_D12` in `sub-DT21` (2back, counting3 and walking).
+
 ## Tasks and events
 
 Each task label occurs in 40 recordings. The labels follow the source filenames.
