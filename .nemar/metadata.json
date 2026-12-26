@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 40 young adults performing cognitive-motor dual-task paradigms. Each participant contributed a resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The dataset contains 240 recordings (about 11.9 hours) with 98 intensity channels each, supporting research on cognitive-motor interference.",
-  "methods_description": "Data were acquired with a BS-3000 fNIRS system (Wuhan Znion Technology) at 11 Hz using 23 sources and 15 detectors forming 49 measured pairs at two wavelengths. Homer recordings were converted to SNIRF without filtering or resampling, and event markers were retained in BIDS event tables.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset on cognitive-motor interference in 40 young adults. Each participant has a resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The release contains 240 raw SNIRF recordings totaling about 11.9 hours.",
+  "methods_description": "Data were acquired with a BS-3000 continuous-wave fNIRS system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths each (98 channels). Original Homer recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,18 +16,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "dual-task"
+      "term": "dual task"
     },
     {
       "term": "cognitive-motor interference"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "walking"
     },
     {
       "term": "working memory"
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "335717568b745d70251ad93c57b1ae21e47f94a664b60a72e12c8e82c867c778"
+  "source_hash": "aee25002a1681179a3e3da71c127e29d3352aa20b829fae58e95c92650fa2b70"
 }
