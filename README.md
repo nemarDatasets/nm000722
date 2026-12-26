@@ -14,7 +14,7 @@ All 240 Homer recordings in the source archive were converted to SNIRF. The curr
 
 The only column in `participants.tsv` is `participant_id`. Each identifier consists of the BIDS prefix `sub-` and the study code shared across that participant’s six recordings. The converter has a general rule for replacing names, initials or dates in source labels. None of the 40 study codes required replacement. The SNIRF headers mark the measurement date and time as unknown.
 
-Earlier revisions included a two-column table, first among the conversion notes and later under `sourcedata/`. Both columns repeated the same 40 study codes without the BIDS prefix. The table contained no filenames, names, initials, dates or additional identifiers. It remains in Git history. The current tree contains neither that table nor a file linking source filenames to BIDS paths.
+Earlier revisions included a two-column table, first among the conversion notes and later under `sourcedata/`. Both columns repeated the same 40 study codes without the BIDS prefix. The table contained no filenames, names, initials, dates or additional identifiers. It remains in Git history. The current tree omits the table. The conversion inventory in `code/conversion/inputs/census_measure.json` lists the original Homer filenames, which use the same study codes and task labels. It contains no BIDS path column.
 
 Earlier commits also retain three quality plots, the source workbook and the original archive. These files are absent from the current tree. The quality statistics remain in `code/qc/`.
 

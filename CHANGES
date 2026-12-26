@@ -1,3 +1,6 @@
+1.0.20	2026-12-26
+	- Distinguished the source filename inventory from the earlier study code table. Corrected the conversion configuration and review notes to describe both marker labels in the recordings.
+
 1.0.19	2026-12-26
 	- Clarified why the converter’s general rule for replacing identifying labels did not apply to this dataset. The earlier code list repeated the same study codes and is absent from this release.
 	- Reconciled the list’s history with the README and clarified the source licence, conversion inputs and omitted quality plots.

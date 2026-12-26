@@ -6,6 +6,6 @@
  "subjects_expected": 40,
  "subjects_evidence": "file codes DT01-DT40, 6 condition files each; census 40",
  "paper_doi": "10.1111/ejn.16333",
- "events_note": "Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), named condition_1 (Homer stimulus column; no condition names in the files). Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.",
+ "events_note": "Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), labelled 1 or condition_1 in the converted recordings. Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.",
  "not_converted_note": "Not converted (available from the source): the behavioural workbook (per-subject counting and 2-back answers and accuracy, walking distance and gait speed in single and dual tasks, dual-task interference scores); Homer aux channels and processed procResult in the .nirs files."
 }

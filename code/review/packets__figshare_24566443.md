@@ -229,7 +229,7 @@ raw data of "Functional near-infrared spectroscopy evidence of cognitive-motor i
 ## Events
 
 - 640 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), named condition_1 (Homer stimulus column; no condition names in the files). Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.
+- Each task recording holds the block onset markers of the source Homer file (3 per task run, 1 in resting), labelled 1 or condition_1 in the converted recordings. Task labels come from the source file names: resting, walking, 2back, counting3 (serial subtraction by 3), walkingand2back and walkingandcounting3. Block durations are not stored in Homer files (n/a); see the paper.
 - Condition labels found by the census: 1.
 
 
