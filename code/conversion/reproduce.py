@@ -19,7 +19,21 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Rebuild the inventory from the original archive without shipping a filename list.
+import zipfile
+with open(os.path.join(a.inputs, 'source_spec.json')) as stream:
+    spec = json.load(stream)
+with zipfile.ZipFile(os.path.join(src, spec['archive'])) as archive:
+    names = [i.filename for i in archive.infolist()
+             if i.filename.endswith('.nirs') and '__MACOSX' not in i.filename.split('/')
+             and not os.path.basename(i.filename).startswith('.')]
+pairs = {os.path.basename(name)[:-5].split('_', 1)[0] for name in names}
+expected = {label + '_' + task + '.nirs' for label in pairs for task in spec['expected_tasks']}
+if (len(names) != spec['expected_recordings'] or len(pairs) != spec['expected_participants']
+        or {os.path.basename(name) for name in names} != expected):
+    raise ValueError('Source archive does not match the expected participant and task counts')
+meas = {'recordings': [{'format': spec['format'], 'path': spec['archive'] + '!' + name}
+                       for name in names]}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

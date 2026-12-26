@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+	- Replaced the archived conversion inventory with source checks that read the original ZIP when the converter runs. Replaced the preliminary paper lookup with a study summary and verified acquisition details.
+
 1.0.20	2026-12-26
 	- Distinguished the source filename inventory from the earlier study code table. Corrected the conversion configuration and review notes to describe both marker labels in the recordings.
 

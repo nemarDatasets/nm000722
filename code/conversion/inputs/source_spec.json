@@ -1,0 +1,14 @@
+{
+  "archive": "fnirs.zip",
+  "format": "nirs",
+  "expected_recordings": 240,
+  "expected_participants": 40,
+  "expected_tasks": [
+    "2back",
+    "counting3",
+    "resting",
+    "walking",
+    "walkingand2back",
+    "walkingandcounting3"
+  ]
+}
