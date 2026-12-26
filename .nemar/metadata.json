@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset on cognitive-motor interference in 40 young adults. Each participant has a resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The release contains 240 raw SNIRF recordings totaling about 11.9 hours.",
-  "methods_description": "Data were acquired with a BS-3000 continuous-wave fNIRS system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths each (98 channels). Original Homer recordings were converted to SNIRF without filtering or resampling.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset of cognitive-motor dual-task performance in 40 young adults. Each participant has one resting recording and five task recordings (walking, 2-back, serial subtraction by three, and walking combined with each cognitive task), giving 240 recordings and about 11.9 hours of data. Raw intensity data from 49 source-detector pairs at two wavelengths were converted to SNIRF without filtering or resampling.",
+  "methods_description": "Data were acquired with a BS-3000 continuous-wave fNIRS system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths each (98 channels). Homer recordings were converted to SNIRF with BIDS-NIRS metadata, and auxiliary channels and processed haemoglobin estimates were excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,9 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "dual task"
@@ -27,10 +25,15 @@
       "term": "cognitive-motor interference"
     },
     {
-      "term": "walking"
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
       "term": "working memory"
+    },
+    {
+      "term": "2-back task"
     }
   ],
   "related_identifiers": [
@@ -74,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "aee25002a1681179a3e3da71c127e29d3352aa20b829fae58e95c92650fa2b70"
+  "source_hash": "1ae90426735c563aad3422932126a91d2b21b4e54b99911a8baf16a4eb7c172d"
 }
