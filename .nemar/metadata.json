@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset of cognitive-motor dual-task performance in 40 young adults. Each participant contributed one resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. In total there are 240 recordings (about 11.9 hours) with 98 intensity channels each, sampled at 11 Hz.",
-  "methods_description": "Data were acquired with a BS-3000 continuous-wave fNIRS instrument (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths each (98 channels). Original Homer files were converted to SNIRF without filtering or resampling, and auxiliary channels and processed haemoglobin estimates were excluded.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 40 young adults performing cognitive-motor dual-task paradigms. Each participant contributed a resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The dataset contains 240 recordings (about 11.9 hours) with 98 intensity channels each, supporting research on cognitive-motor interference.",
+  "methods_description": "Data were acquired with a BS-3000 fNIRS system (Wuhan Znion Technology) at 11 Hz using 23 sources and 15 detectors forming 49 measured pairs at two wavelengths. Homer recordings were converted to SNIRF without filtering or resampling, and event markers were retained in BIDS event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "2-back task"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "working memory"
     }
   ],
   "related_identifiers": [
@@ -77,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "df4d46f9c3a3b10819ae323ad3abbe8284b97c22b380ca38f9addf893382aaf5"
+  "source_hash": "335717568b745d70251ad93c57b1ae21e47f94a664b60a72e12c8e82c867c778"
 }
