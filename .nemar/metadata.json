@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset on cognitive-motor interference in 40 young adults. Each participant has one resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The collection holds 240 raw SNIRF recordings totalling about 11.9 hours, with channel quality annotations.",
-  "methods_description": "Data were acquired with a BS-3000 fNIRS system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths (730 and 850 nm in the files). Homer recordings were converted to SNIRF without filtering or resampling. Channels with very low light or flat signals were marked bad in the channel tables.",
+  "description": "Raw continuous-wave fNIRS recordings from 40 young adults performing cognitive-motor dual-task paradigms. Each participant contributed a resting recording and five task recordings (walking, 2-back, serial subtraction by three, and walking combined with each cognitive task), totaling about 11.9 hours. Data were converted from Homer files to BIDS-NIRS (SNIRF) format with channel quality annotations.",
+  "methods_description": "Data were acquired with a BS-3000 fNIRS instrument (Wuhan Znion Technology) at 11 Hz using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths (98 intensity channels). Raw intensity samples were neither filtered nor resampled. Channels with very low light and no detectable heartbeat, or flat signals, were marked bad in the channel tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,10 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "dual-task"
+      "term": "dual task"
     },
     {
       "term": "cognitive-motor interference"
@@ -30,7 +27,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "n-back working memory task"
+      "term": "working memory"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3ae2e419fd83756bba3971a7758e52d8ac26adbabd878f59f6b0e9ea4da47706"
+  "source_hash": "ff22012de84970e0f13f343672d56e111166e79a744e6259a37ca2fa7508f294"
 }
