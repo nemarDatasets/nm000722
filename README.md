@@ -16,7 +16,7 @@ The only column in `participants.tsv` is `participant_id`. Each identifier consi
 
 Earlier revisions included a two-column table, first among the conversion notes and later under `sourcedata/`. Both columns repeated the same 40 study codes without the BIDS prefix. The table contained no filenames, names, initials, dates or additional identifiers. It remains in Git history. The current tree omits the table. The converter reads the Homer filenames from the original archive and checks for six tasks per participant. The study codes and task labels come from those filenames.
 
-Earlier commits also retain three quality plots, the source workbook and the original archive. These files are absent from the current tree. The quality statistics remain in `code/qc/`.
+The quality statistics are in `code/qc/`.
 
 ## Ethics
 
@@ -26,7 +26,11 @@ The Participants section of the paper states, “Ethical clearance was obtained 
 
 The paper identifies the instrument as a BS-3000 from Wuhan Znion Technology Co. Acquisition and deposited sampling rates are both 11 Hz. The 23 sources and 15 detectors form 49 measured pairs. Each pair has two wavelengths, yielding 98 intensity channels per recording. All 240 SNIRF probe tables and channel tables specify 730 and 850 nm. The paper reports 760 and 850 nm. The conversion retains the file values. The optode tables give two-dimensional layout coordinates with z unavailable.
 
-Eight channels, all at 850 nm, are marked `bad` in the channel tables. Four hold no signal: `S12_D9` in `sub-DT04` (resting), and `S12_D8`, `S12_D9` and `S18_D9` in `sub-DT21` (counting3). Four are partly flat: `S11_D6` in `sub-DT04` (resting), and `S15_D12` in `sub-DT21` (2back, counting3 and walking).
+In total 69 of the 23,520 channel rows are marked `bad` in the channel tables. The signals are unchanged.
+
+In 61 of them, in 43 recordings of 12 participants, the light is below 1 % of the typical light of the recording for at least half of the time, and two tests find no heartbeat. Most are `S9_D4`, `S10_D7` and `S6_D4`. Another 16 rows are as dark but stay `good`: 12 show a heartbeat in one of the tests, and 4 lie in recordings where it cannot be tested reliably.
+
+The other eight, all at 850 nm, are flat. Four hold no signal: `S12_D9` in `sub-DT04` (resting), and `S12_D8`, `S12_D9` and `S18_D9` in `sub-DT21` (counting3). Four are partly flat: `S11_D6` in `sub-DT04` (resting), and `S15_D12` in `sub-DT21` (2back, counting3 and walking).
 
 ## Tasks and events
 

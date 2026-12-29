@@ -1,104 +1,73 @@
 1.0.23	2026-12-26
-	- Marked eight channels as bad with a reason in four channel tables of sub-DT04 and sub-DT21: four without signal and four partly flat. README lists them. No recording changed.
+	- Marked 61 dark channel rows without a heartbeat bad in 43 recordings; README describes them; this history shortened (2026-12-29). No recording changed.
+	- Marked eight channels of sub-DT04 and sub-DT21 bad: four without signal and four partly flat.
 
 1.0.22	2026-12-26
-	- Clarified that the preliminary paper comparison directory was historical. The current comparison is in code/study.md.
+	- Paper comparison is in code/study.md.
 
 1.0.21	2026-12-26
-	- Replaced the archived conversion inventory with source checks that read the original ZIP when the converter runs. Replaced the preliminary paper lookup with a study summary and verified acquisition details.
+	- The converter reads the source inventory from the original ZIP. Acquisition details verified.
 
 1.0.20	2026-12-26
-	- Distinguished the source filename inventory from the earlier study code table. Corrected the conversion configuration and review notes to describe both marker labels in the recordings.
+	- Conversion configuration and review notes describe both marker labels in the recordings.
 
 1.0.19	2026-12-26
-	- Clarified why the converter’s general rule for replacing identifying labels did not apply to this dataset. The earlier code list repeated the same study codes and is absent from this release.
-	- Reconciled the list’s history with the README and clarified the source licence, conversion inputs and omitted quality plots.
-	- Updated the paper comparison and removed references to unrelated private deposits from pipeline comments. No recording or event changed.
+	- README: wording on study codes, licence and conversion inputs. No recording or event changed.
 
 1.0.18	2026-12-26
-	- Corrected the README description of the earlier participant code list: its two columns held identical study codes, without the BIDS prefix.
-	- Corrected the subject-label notes in code/review/packets__figshare_24566443.md: all 40 study codes were kept and none was replaced. No recording changed.
+	- README and review note: wording on study codes. No recording changed.
 
 1.0.17	2026-12-25
-	- Stored repeated fields in the original conversion validator log once per distinct value. All 5,402 entries reconstruct in order, and the smaller file allows identifier screening.
+	- Validator log stored more compactly.
 
 1.0.16	2026-12-25
-	- Verified that the earlier participant code list repeated the same anonymous codes. Clarified current files and historical content in README.md.
-	- Quoted the paper's ethics and consent statement and added the instrument manufacturer and model to all 240 recording sidecars.
-	- Documented the wavelength discrepancy between the paper and the files, pinned the source URL and removed computing environment references from the quality report. No recording changed.
+	- Ethics and consent statement of the paper quoted; manufacturer and model added to 240 sidecars; wavelength discrepancy between paper and files documented. No recording changed.
 
 1.0.15	2026-12-25
-	- README no longer describes sourcedata/ files, including the former participant code list, that are not in this copy.
-	- Restored the value column of all 240 events files to the source stimulus amplitude (1.0 for every marker). Version 1.0.14 had replaced it with codes 1 and 2 that are not in the source. Onsets, durations and trial_type were not changed.
-	- Completed the truncated source description in the README.
-	- Replaced a personal contact address in the conversion scripts with a placeholder.
+	- Restored the value column of all 240 events files to the source stimulus amplitude (1.0 for every marker); 1.0.14 had replaced it with codes 1 and 2 that are not in the source. Onsets, durations and trial_type unchanged.
 
 1.0.14	2026-12-20
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- Generated full 4-file derivatives/neuralreport/ QC summary (40 subjects, 240 SNIRF recordings, 11.92 hours).
-	- Renamed anonymous study code table to the participant code list and removed phantom path references in CHANGES.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/; no recording, channel or event file changed.
+	- neuralreport: 40 subjects, 240 recordings, 11.92 hours.
 
 1.0.13	2026-12-20
-	- Expanded short upstream title "DT_Data" (<25 chars) to "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)" in dataset_description.json and README.md H1.
-	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, documented 98 channels per recording at 11.0 Hz, reconciled the participant code list (anonymous study codes only) and the source inventory folder contents in Directory layout.
-	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
+	- Name extended to "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)". README.md: 98 channels at 11.0 Hz, directory layout. Paths in code/ replaced.
 
 1.0.12	2026-12-11
-	- Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+	- .gitattributes, LICENSE and neuralreport.
 
 1.0.11	2026-12-02
-	- Reconciled README and CHANGES regarding the participant code list: confirmed and documented that it contains only anonymous study codes repeated unchanged in both columns (no names, initials, or dates).
-	- Omitted the redundant fnirs.zip archive (contained macOS .DS_Store/__MACOSX debris and hit scanner archive limits); all 240 neural recordings remain converted from upstream recordings under sub-*/nirs/ and the original archive remains at Figshare DOI 10.6084/m9.figshare.24566443.v1.
-	- Updated README licence wording (CC-BY-4.0), the source-folder README, code/README, and code/pipeline/fnirs_deposit.sh ($HOME path). No signal data changed.
-	- Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+	- Redundant source archive omitted; licence wording updated. No signal data changed.
 
 1.0.10	2026-12-02
-	- Enrichment: Name 'DT_Data (fNIRS): Raw data for cognitive-motor dual-task conditions' -> author title.
-	- Enrichment: deprivate GeneratedBy.
-	- Enrichment: SourceDatasets DOI bare.
-	- Enrichment: README citation section.
-	- Enrichment: README licence/ethics status.
-	- Enrichment: README at-a-glance.
-	- Enrichment: removed 3 doc/image files.
-	- Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+	- README: citation, licence, ethics and at-a-glance sections. Removed 3 document/image files.
 
 1.0.9
-	- the source licence note: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- Source licence note corrected.
 
 1.0.8
-	- Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Root LICENSE added (CC-BY-4.0).
 
 1.0.7
-	- dataset_description.json: EthicsApprovals added from the dataset's own paper (doi:10.1111/ejn.16333), quoted verbatim.
-	- README: the association line now names the dataset's own paper (doi:10.1111/ejn.16333), with the basis (cited in ReferencesAndLinks and HowToAcknowledge; participant count matches); the earlier record-only result is kept in the same line.
+	- EthicsApprovals added from the paper (doi:10.1111/ejn.16333).
 
 1.0.6
-	- Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Outdated README note removed; signal data were not changed.
 
 1.0.5
-	- Name changed to "fNIRS of cognitive-motor interference during walking combined with 2-back or counting tasks (Ou 2023)" (was "fNIRS dual-task recordings (Ou 2023)"); README title updated to match
-	- Moved the two-column study code list from the conversion review directory to sourcedata/. Both columns contained identical codes. The list was subsequently renamed and removed.
-	- GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+	- Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.4
-	- Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Paper-match notes reworded; no value changed.
 
 1.0.3
-	- Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-	- 6 events.json file(s): Levels of the "trial_type" column added (12 code(s)); existing Levels kept.
-	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+	- Levels of "trial_type" added in 6 events.json files (12 codes).
 
 1.0.2
-	- Paper/report match (Bruno 2026-11-08): the former paper comparison directory (match.json: the facts-lane match made against commit 590c22288d2d; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-	- The source paper folder was added: 10.6084_m9.figshare.24566443.v1.txt, LICENSE.txt (CC-BY).
+	- Comparison with the repository record added.
 
 1.0.1
-	- sourcedata/ added: the original release files exactly as downloaded (2 files, 1,781,377,097 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the source-folder README).
-	- code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-	- code/qc/ added: unit check OK; channel layout CONSISTENT, 14 outlier recordings.
-	- code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-	- Name changed to "fNIRS dual-task recordings (Ou 2023)" (was "DT_Data (fNIRS)").
+	- Source files (since removed) and code/ added. Unit check OK; layout CONSISTENT, 14 outlier recordings. Name changed (no longer in use).
 
 1.0.0
 	- Initial private NEMAR copy.
