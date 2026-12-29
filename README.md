@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000722-blue)](https://doi.org/10.82901/nemar.nm000722)
+
 # DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)
 
 This BIDS-NIRS conversion contains 240 raw continuous-wave fNIRS recordings from 40 young adults. Each participant contributed a resting recording and five task recordings. The recordings total 11.923 hours.
