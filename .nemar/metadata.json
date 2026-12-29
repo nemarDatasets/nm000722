@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DT_Data: fNIRS cognitive-motor dual-task dataset (OU, 2023)",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset on cognitive-motor interference in dual-task paradigms. It contains 240 recordings from 40 young adults, each with a resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. Recordings were made with a 49-pair, 98-channel montage and are stored as SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a BS-3000 system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors that form 49 measurement pairs at two wavelengths. Each participant completed resting, walking, standing 2-back, standing serial subtraction, and walking with 2-back or serial subtraction conditions. The original Homer recordings were converted to SNIRF without filtering or resampling.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset on cognitive-motor interference in 40 young adults. Each participant has one resting recording and five task recordings: walking, 2-back, serial subtraction by three, and walking combined with each cognitive task. The collection holds 240 raw SNIRF recordings totalling about 11.9 hours, with channel quality annotations.",
+  "methods_description": "Data were acquired with a BS-3000 fNIRS system (Wuhan Znion Technology) at 11 Hz, using 23 sources and 15 detectors forming 49 measurement pairs with two wavelengths (730 and 850 nm in the files). Homer recordings were converted to SNIRF without filtering or resampling. Channels with very low light or flat signals were marked bad in the channel tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "n-back working memory task"
     }
   ],
   "related_identifiers": [
@@ -64,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.07 GB (242 files)"
+    "417 MB (241 files)"
   ],
   "formats": [
     ".html",
@@ -77,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fcfcd87ec21979f2832a61f375cb8e00c2eb0d59cb34bbd72a9372a8080cf61f"
+  "source_hash": "3ae2e419fd83756bba3971a7758e52d8ac26adbabd878f59f6b0e9ea4da47706"
 }
